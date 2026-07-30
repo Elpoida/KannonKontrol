@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=KannonKontrol
+Comment=Use your camera as a webcam
+Exec=%%DIR%%/KannonKontrol.py
+Path=%%DIR%%
+Icon=%%DIR%%/kannonkontrol-2.svg
+Terminal=false
+Type=Application
+Categories=Video;AudioVideo;Utility;

@@ -1,0 +1,8 @@
+# Backup files
+OLD-*
+*-v*.py
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
